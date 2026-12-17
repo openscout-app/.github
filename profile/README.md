@@ -121,7 +121,7 @@ Scout works inside the tools agents already run in.
       <b>Grok</b>
       <br />
       Scout runs the Grok CLI, and Grok calls <code>scout mcp</code>. Grok Bot
-      connects through hosted MCP.
+      connects through hosted MCP at <code>mcp.openscout.app</code>.
       <br />
       <sub><a href="https://github.com/openscout-app/grok-scout"><code>grok-scout</code></a></sub>
     </td>
