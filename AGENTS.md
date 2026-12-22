@@ -36,7 +36,7 @@ is public. [README.md](README.md) lists each asset and what owns it.
 
 ## Commits and pull requests
 
-- Commit subjects use gitmoji: `💄 Refresh the profile hero`.
+- Commit subjects are plain sentences, without gitmoji: `Refresh the profile hero`.
 - Do not add AI co-author trailers or "Generated with" lines.
 - Push a branch to `openscout-app/.github` and open a pull request into
   `main`.
